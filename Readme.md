@@ -70,7 +70,7 @@
 ### Installation
  **Clone the repository**
 ```bash
-git clone https://github.com/UditJain2622004/backtest-platform.git
+git clone https://github.com/sushiv0722/backtest-platform-main
   ```
  **Navigate to frontend directory**
 ```bash
@@ -116,13 +116,7 @@ The backend API will be available at `http://localhost:5000`
 4. Create a new API key
 5. Copy the key and add it to your backend `.env` file as `OPENAI_API_KEY`
 
-## Team member
-- **Udit Jain** - [Udit Jain](https://github.com/UditJain2622004)
-- **Ankush** - [Ankush Kumar](https://github.com/ankush270)
-- **Ankur** - [Ankur](https://github.com/ankurpunia30)
 
-## Team Name
-- **The Big 3**
 
 
 
